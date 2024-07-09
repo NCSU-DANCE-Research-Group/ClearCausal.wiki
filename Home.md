@@ -2,6 +2,8 @@ Welcome to the FCA wiki!
 
 Here are some helpful pages to get you started.  
 
-* [Changing the analysis modes](https://github.com/NCSU-DANCE-Research-Group/FCA/wiki/Changing-the-analysis-modes)
+* [Getting Started](https://github.com/NCSU-DANCE-Research-Group/FCA/wiki/Getting-started)  
 
-* [Understanding the scripts](https://github.com/NCSU-DANCE-Research-Group/FCA/wiki/Understanding-the-scripts)
+* [Changing the analysis modes](https://github.com/NCSU-DANCE-Research-Group/FCA/wiki/Changing-the-analysis-modes)  
+
+* [Understanding the scripts](https://github.com/NCSU-DANCE-Research-Group/FCA/wiki/Understanding-the-scripts)  
