@@ -32,7 +32,7 @@ poetry shell
 ```
 
 ### 2-C. Alternatively, find our docker container and enter the container instance  
-#### 2-C-1 Install Docker
+#### 2-C-1 Install Docker for your [platform](https://docs.docker.com/engine/install/)
 #### 2-C-2 Build the Docker Image and Run
 ```shell
 docker build -t fca .
