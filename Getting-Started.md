@@ -39,7 +39,7 @@ docker build -t fca .
 docker run -it -v ~/Downloads:/app/Downloads fca
 ```
 
-- `-v ~/Downloads:/app/Downloads`: Binds the `~/Downloads` directory from your local machine to the `/app/Downloads` directory inside the container.
+- `-v ~/Downloads:/app/Downloads`: Binds the `~/Downloads` directory from your local machine to the `/app/Downloads` directory inside the container. You can modify as your needs.
 
 ### 3. Modify the run script
 We provide a script to run the experiments automatically: `./run_3_experiments_multi_outer.sh`  
