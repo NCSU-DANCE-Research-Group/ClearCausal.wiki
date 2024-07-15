@@ -5,7 +5,7 @@ To run the paper demo, download and unzip the data from [Zenodo](https://zenodo.
 The dataset is separated by bug ID referenced in the paper.  
 For instance, you may download B1.zip and unzip like so: `unzip B1.zip`
 
-### 2. Create a virtual environment with the needed libraries (using req.txt)
+### 2-A. Create a virtual environment with the needed libraries (using req.txt)
 Check your python3 version (e.g. python3.8)  
 ```  
 python3 -m pip --version  
@@ -20,23 +20,18 @@ source env/bin/activate && \
 python3 -m pip install -r req.txt  
 ```
 
-### Alternatively, use `Poetry` to install the dependencies (Python >= 3.10)
-#### 1. Collect the data 
-To run the paper demo, download and unzip the data from [Zenodo](https://zenodo.org/uploads/12602272?token=eyJhbGciOiJIUzUxMiJ9.eyJpZCI6IjgxYzIzNTM0LWQ0MzItNDAzOC1hNmZhLWY3OTAzZDNlOWMxNiIsImRhdGEiOnt9LCJyYW5kb20iOiIwZjZhMmRmMGYzZGQzYWJlNjQxODg0OTM1NmQ4MzYwOSJ9.PCbxw2l6IWIoETIkZteCqhtXObniw8yyxNWH8A5xY6RAq-JTD9UlzoZXKc-gx_l5qxus97St47GgfmNQNwCStA)
-The dataset is separated by bug ID referenced in the paper.  
-For instance, you may download B1.zip and unzip like so: `unzip B1.zip`
-#### 2. Install Poetry
-[install with official installer](https://python-poetry.org/docs/#installing-with-the-official-installer)
+### 2-B. Alternatively, use `Poetry` to install the dependencies (Python >= 3.10, using pyproject.toml)
+#### 2-B-1. Install Poetry with the [official installer](https://python-poetry.org/docs/#installing-with-the-official-installer)
 ```shell
 curl -sSL https://install.python-poetry.org | python3 -
 ```
-#### 3. Install the dependencies and enter the python environment
+#### 2-B-2. Install the dependencies and enter the python environment
 ```shell
 poetry install
 poetry shell
 ```
 
-### Alternatively, find our docker container and enter the container instance  
+### 2-C. Alternatively, find our docker container and enter the container instance  
 (steps coming soon)  
 
 ### 3. Modify the run script
