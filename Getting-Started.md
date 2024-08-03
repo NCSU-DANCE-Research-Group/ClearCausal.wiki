@@ -35,12 +35,12 @@ poetry shell
 #### 2-C-1 Install Docker for your [platform](https://docs.docker.com/engine/install/)
 #### 2-C-2 Build the Docker Image and Run
 ```shell
-docker build -t fca .
-docker run -it -v ~/Downloads:/app/Downloads fca
+docker build -t clearcausal .
+docker run -it -v ~/Downloads:/app/Downloads clearcausal
 ```
 
-- `-v ~/Downloads:/app/Downloads`: Binds the `~/Downloads` directory from your local machine to the `/app/Downloads` directory inside the container. You can modify the location as needed.
-
+- `-v ~/Downloads:/app/Downloads`: Binds the `~/Downloads` directory from your local machine to the `/app/Downloads` directory inside the container. You can modify the location as needed.   
+  
 ### 3. Modify the run script
 We provide a script to run the experiments automatically: `./run_3_experiments_multi_outer.sh`  
 ```
@@ -60,10 +60,9 @@ On line 9, choose service or function analysis with the `function_mode` variable
 ```
 ./run_3_experiments_multi_outer.sh  
 ```
-The script outputs result folders for each bug with names that begin with `res_avg_std`. With the default settings, the `combined_correlation_results_wdependency` file contains the FCA results.  
+The script outputs result folders for each bug with names that begin with `res_avg_std`. With the default settings, the `combined_correlation_results_wdependency` file contains the ClearCausal results.  
 Each folder contain the following files:
   * `combined_correlation_results_wdependency` - Results with dependency filtering   
   * `combined_correlation_results_wnamespace`  - Results with namespace filtering  
   * `combined_correlation_results_pure` - Results without filtering  
-
 The corresponding files that contain the word 'all' include the results for each repetition of the experiment.  
