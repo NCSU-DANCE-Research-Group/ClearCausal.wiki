@@ -7,3 +7,5 @@ Here are some helpful pages to get you started.
 * [Changing the analysis modes](https://github.com/NCSU-DANCE-Research-Group/FCA/wiki/Changing-the-analysis-modes)  
 
 * [Understanding the scripts](https://github.com/NCSU-DANCE-Research-Group/FCA/wiki/Understanding-the-scripts)  
+
+* [Advanced Guide: How to Collect Traces](https://github.com/NCSU-DANCE-Research-Group/ClearCausal/wiki/Advanced-Guide:-How-to-Collect-Traces)
