@@ -77,5 +77,5 @@ function_mode="False"
 The script generates result folders for each bug, prefixed with `res_avg_std`. By default, the `combined_correlation_results_wdependency` file contains the ClearCausal results.  
 
 
-# Additional Options
+## Additional Options
 We provide more details in the [wiki](https://github.com/NCSU-DANCE-Research-Group/ClearCausal/wiki), including steps to customize the artifact for running alternative approaches or new data. 
