@@ -55,8 +55,12 @@ poetry shell
 The provided script runs experiments automatically: `./run_3_experiments_multi_outer.sh`.
 
 ### 2-1. Choose Bug IDs
-Edit the script to select the bugs whose data you have downloaded. On line 4, provide a space-separated list of bug IDs:
+Edit the script to select the bugs whose data you have downloaded.
 ```shell
+vim run_3_experiments_multi_outer.sh
+```  
+On line 4, provide a space-separated list of bug IDs, e.g.:  
+```
 bug_ids=("1" "2")
 ```
 
