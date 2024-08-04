@@ -9,6 +9,7 @@ Install Docker for your [platform](https://docs.docker.com/engine/install/).
 ```shell
 docker build -t clearcausal .
 docker run -it clearcausal
+poetry shell
 ```
 
 ### 1-3. Prepare the Dataset
