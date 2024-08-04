@@ -27,7 +27,8 @@ Download and unzip the dataset from [Zenodo](https://zenodo.org/uploads/12602272
 Example for B1.zip:
 ```shell
 unzip B1.zip
-```
+```  
+After the unzip, the bug file folder contents (e.g data_B1_21/) should be in the ClearCausal root directory.  
 
 <!-- #### Create a Virtual Environment
 Check your Python version (e.g., python3.8).
