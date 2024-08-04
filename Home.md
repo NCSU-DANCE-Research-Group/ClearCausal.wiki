@@ -1,4 +1,4 @@
-Welcome to the FCA wiki!
+Welcome to the [ClearCausal](https://github.com/NCSU-DANCE-Research-Group/ClearCausal) wiki!
 
 Here are some helpful pages to get you started.  
 
