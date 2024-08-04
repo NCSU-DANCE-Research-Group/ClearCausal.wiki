@@ -74,10 +74,8 @@ function_mode="False"
 ```shell
 ./run_3_experiments_multi_outer.sh
 ```
-The script generates result folders for each bug, prefixed with `res_avg_std`. By default, the `combined_correlation_results_wdependency` file contains the ClearCausal results. Each folder contains:
+The script generates result folders for each bug, prefixed with `res_avg_std`. By default, the `combined_correlation_results_wdependency` file contains the ClearCausal results.  
 
-- `combined_correlation_results_wdependency` - Results with dependency filtering.
-- `combined_correlation_results_wnamespace` - Results with namespace filtering.
-- `combined_correlation_results_pure` - Results without filtering.
 
-Files with 'all' in the name include results for each experiment repetition.
+# Additional Options
+We provide more details in the [wiki](https://github.com/NCSU-DANCE-Research-Group/ClearCausal/wiki), including steps to customize the artifact for running alternative approaches or new data. 
