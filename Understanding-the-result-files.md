@@ -11,5 +11,5 @@ Each folder contains:
 Files with 'all' in the name include results breakdown for each experiment repetition.
 
 ### Root cause function indentification
-For the function identification analysis, `combined_correlation_results_pure` contains the ClearCausal results while the corresponding file with 'all' suffix contains the results breakdown.
-Recall, that the service has been narrowed down so this stage does not involve service dependency filtering.
+For the function identification analysis, `combined_correlation_results_pure` contains the ClearCausal results while the corresponding file with 'all' suffix contains the results breakdown.  
+Recall, that the service has been narrowed down so this stage does not involve service dependency filtering.  
